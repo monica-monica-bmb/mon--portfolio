@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Portfolio Monica</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+color:white;
+
+/* image de fond */
+
+background-image:url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+}
+
+/* couche floue */
+
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.5);
+backdrop-filter:blur(6px);
+z-index:-1;
+}
+
+/* header */
+
+header{
+text-align:center;
+padding:80px 20px;
+}
+
+header h1{
+font-size:45px;
+}
+
+header p{
+font-size:20px;
+}
+
+/* photo */
+
+.photo{
+text-align:center;
+margin-top:-40px;
+}
+
+.photo img{
+width:260px;
+height:320px;
+border-radius:15px;
+border:5px solid white;
+object-fit:cover;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+/* sections */
+
+section{
+max-width:1000px;
+margin:40px auto;
+padding:40px;
+background:rgba(255,255,255,0.1);
+border-radius:15px;
+backdrop-filter:blur(10px);
+}
+
+h2{
+text-align:center;
+}
+
+/* compétences */
+
+.skills{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.skill{
+background:#6366f1;
+padding:10px 20px;
+border-radius:30px;
+}
+
+/* projets */
+
+.projets{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.carte{
+background:white;
+color:#333;
+border-radius:15px;
+overflow:hidden;
+transition:0.4s;
+}
+
+.carte:hover{
+transform:scale(1.05);
+}
+
+.carte img{
+width:100%;
+height:160px;
+object-fit:cover;
+}
+
+.carte h3{
+padding:10px;
+}
+
+.carte p{
+padding:0 10px 20px 10px;
+}
+
+/* bouton */
+
+.contact{
+text-align:center;
+}
+
+button{
+background:#6366f1;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:30px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#4f46e5;
+}
+
+footer{
+text-align:center;
+padding:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Monica Bambi</h1>
+<p>Étudiante en Informatique | Développement Web</p>
+
+</header>
+
+<div class="photo">
+
+<!-- ajoute ta photo ici -->
+<img src="photo.jpg">
+
+</div>
+
+<section>
+
+<h2>À propos de moi</h2>
+
+<p style="text-align:center;max-width:700px;margin:auto;">
+Passionnée par la technologie, je développe des applications
+et des systèmes informatiques modernes.
+</p>
+
+</section>
+
+<section>
+
+<h2>Compétences</h2>
+
+<div class="skills">
+
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">PHP</div>
+<div class="skill">SQL</div>
+<div class="skill">MERISE</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Mes Projets</h2>
+
+<div class="projets">
+
+<div class="carte">
+<img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5">
+<h3>Reconnaissance Faciale</h3>
+<p>Système capable d’identifier une personne grâce à son visage.</p>
+</div>
+
+<div class="carte">
+<img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c">
+<h3>Système d'inscription</h3>
+<p>Application permettant de gérer les inscriptions.</p>
+</div>
+
+<div class="carte">
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9">
+<h3>Boutique de coiffure</h3>
+<p>Site web de vente de produits de coiffure.</p>
+</div>
+
+<div class="carte">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+<h3>MCD Base de données</h3>
+<p>Modélisation d’un système d'information avec MERISE.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contact">
+
+<h2>Contactez-moi</h2>
+
+<p>Email : monicabambi07@icloud.com</p>
+
+<a href="mailto:monicabambi07@icloud.com">
+<button>Envoyer un message</button>
+</a>
+
+</section>
+
+<footer>
+
+<p>© 2026 Monica Portfolio</p>
+
+</footer>
+
+</body>
+</html>
